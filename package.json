@@ -1,6 +1,6 @@
 {
   "name": "@otpusk/excursion-api",
-  "version": "0.0.67",
+  "version": "0.0.68",
   "description": "",
   "main": "dist/cjs/index.js",
   "module": "dist/esm/index.js",
@@ -25,10 +25,7 @@
   ],
   "scripts": {
     "start": "BABEL_ENV=cjs babel-node src/playground.js",
-    "transpile": "BABEL_ENV=cjs babel src --out-dir dist/cjs --ignore src/playground.js",
-    "transpile:esm": "BABEL_ENV=esm babel src --out-dir dist/esm --ignore src/playground.js",
-    "build": "npm run transpile && npm run transpile:esm",
-    "publish-package": "npm publish"
+    "transpile": "BABEL_ENV=cjs babel src --out-dir dist/cjs --ignore src/playground.js && BABEL_ENV=esm babel src --out-dir dist/esm --ignore src/playground.js",    "publish-package": "npm publish"
   },
   "author": "Oleksandr Fishchenko",
   "license": "ISC",
