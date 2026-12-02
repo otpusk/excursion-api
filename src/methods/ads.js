@@ -80,7 +80,7 @@ export async function getAgencies (query, token) {
                         facade,
                         workingTime,
                         city:       Number(city),
-                        agencyLogo: `https://www.otpusk.com/logos/${agencyLogo}`,
+                        agencyLogo: `https://pro.otpusk.com/logos/${agencyLogo}`,
                     };
                 });
             }) : [];
