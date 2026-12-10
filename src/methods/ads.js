@@ -4,7 +4,7 @@ import { call } from '../fn';
 export async function getAgencies (query, token) {
 
     /*
-     * Алгоритм нормализации агенств с эндпоинта export.otpusk.com/api/escursions/agency
+     * Алгоритм нормализации агенств с эндпоинта pro.otpusk.com/api/excursions/agency
      *
      * Нужно получить массив объектов офисов
      *
