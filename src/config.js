@@ -1,7 +1,6 @@
 const host =  process.env.LOCAL_ENV
     ? '/api'
     : process.env.ENV === "production" ? 'https://new.otpusk.com/api' : 'https://new.staging.otpusk.com/api';
-const exportOtpusk = 'https://export.otpusk.com/api';
 const otpusk = 'https://www.otpusk.com';
 
 const endpoints = Object.freeze({
@@ -20,7 +19,6 @@ const endpoints = Object.freeze({
     getShowplace:           `${host}/excursions/showplace`,
     getCategory:            `${host}/excursions/category`,
     getLocationsInfo:       `${host}/excursions/locations_info`,
-    getAgencies:            `${exportOtpusk}/excursions/agency`,
     sendExcursionOrder:     `${otpusk}/tour/order`,
     countryMeta:            `${host}/seo/country`,
     cityMeta:               `${host}/seo/city`,
